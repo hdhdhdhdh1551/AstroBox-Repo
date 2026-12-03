@@ -1,4 +1,4 @@
- 3=}c^�UBM+�3,/�ڥ�����?�!��
+ �Ϸ�l[^'m��9�p`(�&���w��� ���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -713,10 +713,7 @@ xmrw5xringZxmrw6Zxmb10nfcZxmb11b
 force_paidp�
 979877566082四个大的数字	watchface"imwjh*astrobox-resource-9798775660822876e726:media/preview-256.pngBmedia/1cover_2160x1440.pngJ	大数字J数字J简约J极简J趣味JseegoodJAODJ息屏RxiaomiZxmrw6b
 force_paidp�
-com.qianse.band茜色	quick_app"mcpotato1123*!astrobox-resource-com-qianse-band2dc6a3de:media/icon.pngB/media/主界面_封面+标题_3x2_2400x1600.jpgJGalgameJ茜色J游戏J土豆RxiaomiZxmb9pp�
-com.kjsjksjsjaiwjjw.chess国际象棋	quick_app"33520276q-dotcom*vale22c73352b:media/icon.pngB"media/chess_poster_v2_1200x800.pngJ游戏J	快应用J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmws4Zxmws441Z
-xmws4xringZxmws3Zxmb9pZxmws5Zxmws541p�
+com.qianse.band茜色	quick_app"mcpotato1123*!astrobox-resource-com-qianse-band2dc6a3de:media/icon.pngB/media/主界面_封面+标题_3x2_2400x1600.jpgJGalgameJ茜色J游戏J土豆RxiaomiZxmb9pp�
 com.astranexus.astramaiAstraMai	quick_app"QHBSSrl*AstraMai2479278a:media/icon.pngB6media/7DE50FD6AC346BEEB0951B76792DEB32 (自定义).pngJ街机音游J舞萌DXJ中二节奏JPhigrosJosu!RxiaomiZ
 xmrw5xringZxmrw5Zxmrw6Zxmb9pZxmb10pp�
 979825266001心跳文学部 莫妮卡	watchface"	sf-yuzifu*Monika2f43dd6f:icon.pngBimages/preview.pngJ表盘J	可互动J心跳文学部J	莫妮卡JddlcJDDLCJDoki Doki Literature ClubJ心跳文学社J	二次元J多设备支持JMonikaJmonikaRxiaomiZxmb9Zxmb9pZxmws4Zxmws441Z
@@ -1162,10 +1159,6 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
 recircle重圆res_pack"Alittlejelly*astrobox-resource-recircle2a99bff9:media/icon.pngBmedia/xuanfaTu.pngJ	超椭圆J平滑圆角J200wJ彩色图标J圆形图标RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
-com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master2a0a9e1a:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
-xmws4xringZ
-xmrw5xringb
 force_paidp�
 979830970243Mirror Flow	watchface"auberdominique23-hash*
 Mirrorflow2406379e:media/1000020500.pngBmedia/1000019566.pngJ液态玻璃J桌面J	大数字J时间感知RxiaomiZxmb9pZxmb10pb
@@ -1563,7 +1556,7 @@ force_paidp�
 com.xbstudio.arespreview阿瑞斯病毒	quick_app"xbtnb**astrobox-resource-com-xbstudio-arespreview26dc3441:media/75055.pngBmedia/75213.jpgJ生存J剧情J解谜RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws4Zxmws5b
 force_paidp�
-979815141180双列视图	watchface"yamu81663-dot*astrobox-resource-9798151411802eb14616:media/13671.pngB$media/无标题62_20261116230743.pngJ原生应用J注入J表盘RxiaomiZxmb9Zxmb10Zxmb10nfcb
+979815141180双列视图	watchface"yamu81663-dot*astrobox-resource-9798151411802c7c2f82:media/13671.pngB$media/无标题62_20261116230743.pngJ原生应用J注入J表盘RxiaomiZxmb9Zxmb10Zxmb10nfcb
 force_paidp�
 979813953207小羊报时	watchface"mechanic42d-alt*astrobox-resource-979813953207270d71ec:(media/小羊报时-圆形图标-512.webpB+media/小羊报时-3比2横版海报-r1.jpgJ互动表盘J小羊报时J	治愈系RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -1602,4 +1595,11 @@ force_paidp�
 force_paidp�
 io.github.gsjsjzhznsz.githubVela Github	quick_app"Gsjsjzhznsz*.astrobox-resource-io-github-gsjsjzhznsz-github2f12ec58:media/logo.pngBmedia/1000035719.jpgJgithubJaiJchatgptRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
+com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master23741494:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
+xmws4xringZ
+xmrw5xringb
+force_paidp�
+com.kjsjksjsjaiwjjw.chess国际象棋	quick_app"33520276q-dotcom*vale22d9b5687:media/icon.pngB"media/chess_poster_v2_1200x800.pngJ游戏J	快应用J免费RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmws4Zxmws441Z
+xmws4xringZxmws3Zxmb9pZxmws5Zxmws541p
